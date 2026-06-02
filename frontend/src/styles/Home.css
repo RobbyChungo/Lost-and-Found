@@ -1,0 +1,594 @@
+body {
+  background: #f5f7fb;
+  font-family: Arial, sans-serif;
+}
+
+.home-container {
+  padding: 40px;
+}
+
+.top-section {
+  display: flex;
+  gap: 15px;
+  align-items: center;
+  margin-bottom: 40px;
+  flex-wrap: wrap;
+}
+
+.search-bar {
+  flex: 1;
+  padding: 14px;
+
+  border: 1px solid #ccc;
+  border-radius: 8px;
+
+  font-size: 15px;
+}
+
+.filter-buttons {
+  display: flex;
+  gap: 10px;
+}
+
+.filter-buttons button,
+.create-btn {
+  padding: 12px 18px;
+
+  border: none;
+  border-radius: 8px;
+
+  background: #000B5C;
+  color: white;
+
+  cursor: pointer;
+}
+
+.items-grid {
+  display: grid;
+
+  grid-template-columns:
+    repeat(auto-fit, minmax(280px, 1fr));
+
+  gap: 20px;
+}
+
+.item-card {
+  background: white;
+
+  border-radius: 12px;
+
+  overflow: hidden;
+
+  box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+}
+
+.item-card img {
+  width: 100%;
+  height: 220px;
+
+  object-fit: cover;
+}
+
+.item-content {
+  padding: 20px;
+}
+
+.item-content h3 {
+  color: #000B5C;
+  margin-bottom: 10px;
+}
+
+.item-content p {
+  color: gray;
+  margin-bottom: 15px;
+}
+
+.lost-label {
+  background: #dc2626;
+
+  color: white;
+
+  padding: 6px 12px;
+
+  border-radius: 6px;
+
+  font-size: 12px;
+
+  font-weight: bold;
+
+  display: inline-block;
+
+  margin-top: 10px;
+}
+
+.found-label {
+  background: #16a34a;
+
+  color: white;
+
+  padding: 6px 12px;
+
+  border-radius: 6px;
+
+  font-size: 12px;
+
+  font-weight: bold;
+
+  display: inline-block;
+
+  margin-top: 10px;
+}
+
+.item-content small {
+  display: block;
+  margin-top: 15px;
+  color: gray;
+}
+.card-buttons {
+  margin-top: 20px;
+}
+
+.claim-btn {
+  padding: 10px 16px;
+
+  border: none;
+  border-radius: 6px;
+
+  background: #000B5C;
+  color: white;
+
+  cursor: pointer;
+}
+.claim-btn:last-child {
+  background: #000B5C;
+}
+/* CLAIM BUTTON */
+.claim-btn {
+  background-color: #000B5C;
+  color: white;
+  border: none;
+  padding: 10px 16px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.claim-btn:hover {
+  background-color: #15803d;
+}
+
+/* ITEM FOUND BUTTON */
+.claimed-btn {
+  background-color:#000B5C;
+  color: white;
+  border: none;
+  padding: 10px 16px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.claimed-btn:hover {
+  background-color: #b91c1c;
+}
+
+.item-image {
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.item-image:hover {
+  transform: scale(1.03);
+}
+
+.dark-mode .item-card {
+  background-color: #1e1e1e;
+  color: white;
+  border: 1px solid #333;
+}
+
+.dark-mode .item-content p,
+.dark-mode .item-content small,
+.dark-mode .item-content h3 {
+  color: white;
+}
+
+.dark-mode .search-bar {
+  background-color: #1e1e1e;
+  color: white;
+  border: 1px solid #444;
+}
+
+.dark-mode .top-section button {
+  background-color: #333;
+  color: white;
+}
+
+.post-date {
+  margin-top: 10px;
+  font-size: 13px;
+  color: gray;
+}
+
+.dark-mode .post-date {
+  color: #bdbdbd;
+}
+.claim-image {
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.claim-image:hover {
+  transform: scale(1.03);
+}
+
+.item-image {
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.item-image:hover {
+  transform: scale(1.03);
+}
+
+.image-modal {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.9);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 2000;
+}
+
+.modal-image {
+  max-width: 90%;
+  max-height: 90%;
+  border-radius: 12px;
+}
+
+.close-modal {
+  position: absolute;
+  top: 20px;
+  right: 30px;
+  color: white;
+  font-size: 40px;
+  cursor: pointer;
+}
+
+.post-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.post-notifications {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+
+.claim-badge {
+  background-color: red;
+  color: white;
+  padding: 4px 8px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: bold;
+}
+
+.claimed-tick {
+  font-size: 18px;
+}
+
+.nav-bell {
+  margin-left: 8px;
+  background: red;
+  color: white;
+  padding: 3px 7px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: bold;
+}
+
+.lost-label {
+  background: #dc2626;
+
+  color: white;
+
+  padding: 6px 12px;
+
+  border-radius: 20px;
+
+  font-size: 12px;
+
+  font-weight: bold;
+}
+
+.found-label {
+  background: #16a34a;
+
+  color: white;
+
+  padding: 6px 12px;
+
+  border-radius: 20px;
+
+  font-size: 12px;
+
+  font-weight: bold;
+}
+
+.claimed-btn {
+  position: relative;
+
+  transition: 0.3s ease;
+}
+
+.claimed-btn:hover {
+  background: #dc2626;
+
+  transform: translateY(-2px);
+}
+
+
+
+/* FILTER BUTTONS */
+
+.filter-buttons button:hover {
+  background: #16a34a;
+  color: white;
+}
+
+
+/* CREATE POST BUTTON */
+
+.create-btn:hover {
+  background: #16a34a;
+  color: white;
+}
+
+
+/* MY POSTS BUTTON */
+
+.filter-buttons a button:hover {
+  background: #16a34a;
+  color: white;
+}
+
+
+/* LOGOUT BUTTON */
+
+.logout-btn:hover {
+  background: #dc2626;
+  color: white;
+}
+
+.poster-name {
+  font-size: 13px;
+
+  margin-bottom: 6px;
+
+  color: #666;
+}
+
+.dark-mode .poster-name {
+  color: #ccc;
+}
+
+.poster-name strong {
+  color: #2563eb;
+}
+
+
+.no-posts {
+  width: 100%;
+
+  padding: 60px 20px;
+
+  text-align: center;
+
+  background: white;
+
+  border-radius: 16px;
+
+  box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+
+  margin-top: 20px;
+}
+
+.dark-mode .no-posts {
+  background: #111827;
+
+  color: white;
+}
+
+.no-posts h3 {
+  font-size: 24px;
+
+  margin-bottom: 10px;
+
+  color: #000B5C;
+}
+
+.dark-mode .no-posts h3 {
+  color: #60a5fa;
+}
+
+.no-posts p {
+  color: gray;
+
+  margin-bottom: 20px;
+}
+
+.create-first-post-btn {
+  padding: 14px 24px;
+
+  border: none;
+
+  border-radius: 10px;
+
+  background: #2563eb;
+
+  color: white;
+
+  font-size: 15px;
+
+  font-weight: bold;
+
+  cursor: pointer;
+
+  transition: 0.3s ease;
+}
+
+.create-first-post-btn:hover {
+  background: #16a34a;
+
+  transform: translateY(-2px);
+}
+
+
+
+
+/* DELETE MODAL */
+
+.delete-modal {
+  position: fixed;
+  top: 0;
+  left: 0;
+
+  width: 100%;
+  height: 100%;
+
+  background: rgba(0, 0, 0, 0.65);
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  z-index: 3000;
+}
+
+.delete-box {
+  width: 90%;
+  max-width: 420px;
+
+  background: white;
+
+  padding: 30px;
+
+  border-radius: 18px;
+
+  text-align: center;
+
+  box-shadow: 0 10px 40px rgba(0,0,0,0.35);
+
+  animation: popupFade 0.25s ease;
+}
+
+.delete-box h2 {
+  color: #000B5C;
+
+  margin-bottom: 15px;
+
+  font-size: 24px;
+}
+
+.delete-box p {
+  color: #444;
+
+  font-size: 15px;
+
+  line-height: 1.5;
+
+  margin-bottom: 25px;
+}
+
+/* DARK MODE */
+
+.dark-delete {
+  background: #111827;
+
+  border: 1px solid rgba(255,255,255,0.08);
+}
+
+.dark-delete h2 {
+  color: #60a5fa;
+}
+
+.dark-delete p {
+  color: #d1d5db;
+}
+
+/* BUTTONS */
+
+.delete-buttons {
+  display: flex;
+
+  gap: 15px;
+}
+
+.delete-buttons button {
+  flex: 1;
+
+  padding: 13px;
+
+  border: none;
+
+  border-radius: 10px;
+
+  font-size: 15px;
+
+  font-weight: bold;
+
+  cursor: pointer;
+
+  transition: all 0.3s ease;
+
+  color: white;
+}
+
+/* YES BUTTON */
+
+.yes-delete {
+  background: #000B5C;
+}
+
+.yes-delete:hover {
+  background: #16a34a;
+
+  transform: translateY(-2px);
+}
+
+/* NO BUTTON */
+
+.no-delete {
+  background: #000B5C;
+}
+
+.no-delete:hover {
+  background: #dc2626;
+
+  transform: translateY(-2px);
+}
+
+/* POPUP ANIMATION */
+
+@keyframes popupFade {
+
+  from {
+    opacity: 0;
+    transform: scale(0.9);
+  }
+
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+

@@ -1,0 +1,131 @@
+.register-page {
+  height: 100vh;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  background: linear-gradient(
+    135deg,
+    #0f172a,
+    #1e293b
+  );
+
+  padding: 20px;
+}
+
+.register-box {
+  width: 100%;
+  max-width: 420px;
+
+  background: rgba(255, 255, 255, 0.08);
+
+  backdrop-filter: blur(10px);
+
+  border: 1px solid rgba(255,255,255,0.1);
+
+  border-radius: 20px;
+
+  padding: 40px 30px;
+
+  box-shadow: 0 8px 32px rgba(0,0,0,0.3);
+
+  color: white;
+}
+
+.register-box h2 {
+  text-align: center;
+
+  margin-bottom: 25px;
+
+  font-size: 28px;
+
+  font-weight: bold;
+}
+
+.register-form {
+  display: flex;
+  flex-direction: column;
+
+  gap: 18px;
+}
+
+.register-form input {
+  padding: 14px;
+
+  border: none;
+
+  border-radius: 10px;
+
+  outline: none;
+
+  font-size: 15px;
+
+  background: rgba(255,255,255,0.12);
+
+  color: white;
+}
+
+.register-form input::placeholder {
+  color: rgba(255,255,255,0.7);
+}
+
+.register-form button {
+  padding: 14px;
+
+  border: none;
+
+  border-radius: 12px;
+
+  background: linear-gradient(
+    135deg,
+    #2563eb,
+    #1d4ed8
+  );
+
+  color: white;
+
+  font-size: 16px;
+
+  font-weight: 600;
+
+  letter-spacing: 0.5px;
+
+  cursor: pointer;
+
+  transition: all 0.3s ease;
+
+  box-shadow: 0 4px 15px rgba(37, 99, 235, 0.4);
+}
+.register-form button:hover {
+  transform: translateY(-3px);
+
+  box-shadow: 0 8px 20px rgba(37, 99, 235, 0.5);
+
+  background: linear-gradient(
+    135deg,
+    #1d4ed8,
+    #2563eb
+  );
+}
+
+.register-link {
+  margin-top: 20px;
+
+  text-align: center;
+
+  font-size: 14px;
+}
+
+.register-link a {
+  color: #60a5fa;
+
+  text-decoration: none;
+
+  font-weight: bold;
+}
+
+
+
+
+

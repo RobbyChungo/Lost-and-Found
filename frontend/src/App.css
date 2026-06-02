@@ -1,0 +1,28 @@
+.dark-mode {
+  background-color: #121212;
+  color: white;
+  min-height: 100vh;
+}
+
+.dark-mode input,
+.dark-mode textarea,
+.dark-mode select {
+  background-color: #1e1e1e;
+  color: white;
+  border: 1px solid #444;
+}
+
+.dark-mode .post-card,
+.dark-mode .create-box,
+.dark-mode .claim-box,
+.dark-mode .login-box,
+.dark-mode .register-box {
+  background-color: #1e1e1e;
+  color: white;
+}
+
+.dark-mode button {
+  color: white;
+}
+
+
